@@ -2,5 +2,6 @@ Hello, Git!
 A new line
 This is a change in the main branch.
 This is a change in feature-divergent branch.
-
 This is another change in main.
+
+This is a rebase example.
